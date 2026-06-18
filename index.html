@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>נהלים מעודכנים למאבחנות</title>
+    
+    <!-- WhatsApp & Facebook Preview Metadata (Open Graph) -->
+    <meta property="og:title" content="נהלים מעודכנים למאבחנות">
+    <meta property="og:description" content="אפשרויות - מרכז אבחון וטיפול לילדים והורים. מדריך אינטראקטיבי מעודכן לתשפ&quot;ה-תשפ&quot;ו.">
+    <meta property="og:type" content="website">
+
+    <!-- Tailwind CSS & Lucide Icons CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Assistant', sans-serif;
+            overflow-x: hidden;
+            background-color: #ffffff;
+            margin: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        /* Smooth horizontal scrolling for mobile navigation tab bar */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        /* Active Tab Navigation state */
+        .tab-btn-active {
+            background-color: #F58220 !important;
+            color: white !important;
+            border-color: white !important;
+            transform: scale(1.05);
+        }
+
+        /* Modal open scroll lock */
+        .modal-open {
+            overflow: hidden;
+        }
+
+        /* Animation */
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-slide {
+            animation: slideIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- Header - Styled in Lime Green with White boxes and Efsharuyot Orange branding (No Logo Circles) -->
+    <header class="bg-[#A3D133] shadow-md sticky top-0 z-50 py-5 px-4 border-b-4 border-white/20">
+        <div class="max-w-6xl mx-auto flex flex-col items-center gap-5">
+            
+            <div class="flex items-center gap-4 w-full">
+                <!-- White Rectangle Header Box with custom border - Matching website design -->
+                <div class="bg-white px-6 py-4 rounded-2xl shadow-lg flex-grow text-center border-2 border-[#F58220]">
+                    <h1 class="text-2xl md:text-3xl font-black text-[#F58220] m-0 leading-tight">נהלים מעודכנים למאבחנות</h1>
+                    <p class="text-sm md:text-lg text-slate-700 font-bold m-0 mt-1">אפשרויות - מרכז אבחון וטיפול לילדים והורים</p>
+                </div>
+            </div>
+
+            <!-- Navigation Menu - Perfectly scrollable horizontally with Swipe gesture on mobile -->
+            <nav class="w-full overflow-x-auto no-scrollbar py-1">
+                <div class="flex flex-nowrap md:justify-center gap-3 min-w-max pb-2 px-2">
+                    <button id="nav-principles" onclick="changeTab('principles')" class="tab-btn px-6 py-3 text-base md:text-xl font-bold rounded-full transition-all border-2 bg-white text-[#F58220] border-[#F58220]/20 shadow-sm tab-btn-active">
+                        תוקף ומטרת האבחון
+                    </button>
+                    <button id="nav-levels" onclick="changeTab('levels')" class="tab-btn px-6 py-3 text-base md:text-xl font-bold rounded-full transition-all border-2 bg-white text-[#F58220] border-[#F58220]/20 shadow-sm">
+                        רמות תפקוד (1-4)
+                    </button>
+                    <button id="nav-digital" onclick="changeTab('digital')" class="tab-btn px-6 py-3 text-base md:text-xl font-bold rounded-full transition-all border-2 bg-white text-[#F58220] border-[#F58220]/20 shadow-sm">
+                        המהפכה הדיגיטלית (בע"פ)
+                    </button>
+                    <button id="nav-matrix" onclick="changeTab('matrix')" class="tab-btn px-6 py-3 text-base md:text-xl font-bold rounded-full transition-all border-2 bg-white text-[#F58220] border-[#F58220]/20 shadow-sm">
+                        מטריצת התאמות
+                    </button>
+                </div>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-6xl mx-auto px-4 py-8 md:py-12 flex-grow w-full">
+
+        <!-- TAB 1: principles (תוקף ומטרת האבחון) -->
+        <section id="content-principles" class="tab-section bg-slate-50 p-6 md:p-10 rounded-3xl shadow-sm border border-slate-200 animate-slide">
+            <h2 class="text-3xl md:text-4xl font-black text-[#1A1A1A] mb-8 border-r-8 border-[#F58220] pr-4">נהלים, תוקף ומהות האבחון</h2>
+            
+            <div class="bg-white p-6 md:p-8 rounded-2xl mb-10 shadow-sm border-r-8 border-[#A3D133]">
+                <h3 class="text-xl md:text-2xl font-black text-[#F58220] mb-4 underline decoration-[#A3D133] underline-offset-8">מדוע אנו מאבחנים? (מעבר לבירוקרטיה)</h3>
+                <p class="text-lg md:text-xl leading-relaxed text-slate-800 font-medium m-0">
+                    מטרת האבחון היא לא רק ההכרה של מערכת החינוך ומתן ההתאמות. **האבחון חשוב מאד לילד ולהורים**, להבנת הקשיים עמם הילד מתמודד ולאפשר מענה נכון ומדויק לקשיים. הבנה זו מאפשרת לילד לפתח אסטרטגיות פיצוי, בונה חוסן רגשי ומסייעת להורים להיות סוכני שינוי מודעים.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="p-6 bg-white rounded-2xl border border-slate-200 flex items-start gap-4 shadow-sm">
+                    <i data-lucide="history" class="w-12 h-12 text-[#F58220] shrink-0 mt-1"></i>
+                    <div>
+                        <h4 class="text-xl md:text-2xl font-bold text-[#1A1A1A] mb-2">תוקף האבחון לבגרויות</h4>
+                        <p class="text-base md:text-lg leading-relaxed text-slate-700 m-0">אבחון תקף להגשה לוועדות ההתאמות המחוזיות הוא אבחון שנערך **החל מה-1 ביולי של סיום כיתה ו'**.</p>
+                    </div>
+                </div>
+                <div class="p-6 bg-white rounded-2xl border border-slate-200 flex items-start gap-4 shadow-sm">
+                    <i data-lucide="target" class="w-12 h-12 text-[#A3D133] shrink-0 mt-1"></i>
+                    <div>
+                        <h4 class="text-xl md:text-2xl font-bold text-[#1A1A1A] mb-2">אבחון בבית הספר היסודי</h4>
+                        <p class="text-base md:text-lg leading-relaxed text-slate-700 m-0">רצוי במקרים מסוימים לערוך אבחון כבר ביסודי לשם קבלת תמיכות פדגוגיות וסל שילוב. אבחונים אלו ידרשו עדכון לקראת הבגרויות, אך הם קריטיים למניעת פערים לימודיים ורגשיים מצטברים.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 2: levels (רמות תפקוד 1-4) -->
+        <section id="content-levels" class="tab-section hidden space-y-8 animate-slide">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-black mb-2 text-[#1A1A1A]">אפיון רמות תפקוד (1-4)</h2>
+                <p class="text-xl text-slate-600 font-bold">לחצו על הכרטיסייה למידע אסטרטגי ומעמיק</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Level 1-2 button -->
+                <button onclick="showLevelDetails('1-2')" class="bg-white p-6 md:p-10 rounded-[2.5rem] shadow-xl border-t-[12px] border-[#A3D133] text-right hover:bg-slate-50 transition-all flex flex-col items-start border-2 border-slate-100">
+                    <h3 class="text-3xl font-black text-[#1A1A1A] mb-1">רמה 1-2</h3>
+                    <p class="text-xl font-bold text-[#F58220] mb-6">שילוב / סל מוסדי</p>
+                    <ul class="space-y-2 text-base md:text-lg text-slate-700 list-disc list-inside grow text-right font-medium">
+                        <li>תפקוד תקין עד בינוני בכיתה רגילה.</li>
+                        <li>זכאות להוראה מותאמת ותמיכה מצוות השילוב.</li>
+                    </ul>
+                    <div class="mt-6 flex items-center gap-2 text-[#F58220] font-black text-sm">
+                        <i data-lucide="arrow-left" class="w-4 h-4"></i> להרחבה על היתרון האסטרטגי
+                    </div>
+                </button>
+
+                <!-- Level 3-4 button -->
+                <button onclick="showLevelDetails('3-4')" class="bg-white p-6 md:p-10 rounded-[3rem] shadow-xl border-t-[12px] border-[#F58220] text-right hover:bg-slate-50 transition-all flex flex-col items-start border-2 border-slate-100">
+                    <h3 class="text-3xl font-black text-[#1A1A1A] mb-1">רמה 3-4</h3>
+                    <p class="text-xl font-bold text-[#A3D133] mb-6">חנ"מ / סל אישי</p>
+                    <ul class="space-y-2 text-base md:text-lg text-slate-700 list-disc list-inside grow text-right font-medium">
+                        <li>תפקוד נמוך או פולי-לקות המשפיעה על כל תחומי החיים.</li>
+                        <li>זכאות לכיתה קטנה או שילוב עמוק.</li>
+                        <li>סל אישי הכולל שעות טיפוליות ופארא-רפואיות.</li>
+                    </ul>
+                    <div class="mt-6 flex items-center gap-2 text-[#A3D133] font-black text-sm">
+                        <i data-lucide="brain" class="w-4 h-4"></i> מהי פולי-לקות? לחצו כאן
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- TAB 3: digital (המהפכה הדיגיטלית בע"פ) -->
+        <section id="content-digital" class="tab-section hidden bg-slate-50 p-6 md:p-10 rounded-3xl shadow-sm border border-slate-200 animate-slide">
+            <h2 class="text-2xl md:text-3xl font-black text-[#1A1A1A] mb-8 border-r-8 border-[#A3D133] pr-4">המהפכה הדיגיטלית - ביטול מבחן בע"פ</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 md:p-10 rounded-[2.5rem] shadow-sm border-b-[12px] border-[#F58220]">
+                    <h3 class="text-xl md:text-2xl font-black mb-6 flex items-center gap-4 text-[#F58220] underline decoration-[#A3D133] underline-offset-8">
+                        <i data-lucide="monitor" class="w-8 h-8 md:w-10 md:h-10"></i> המבחן הממוחשב (iTest)
+                    </h3>
+                    <p class="text-base md:text-lg leading-relaxed text-slate-800 font-medium m-0">
+                        החל מתשפ"ו, הברירה המחדל להיבחנות בע"פ היא ממוחשבת. התלמיד מקליט את עצמו או מקליד את תשובותיו. המורה המקצועי כבר לא בוחן את תלמידו.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 md:p-10 rounded-[2.5rem] shadow-sm border-b-[12px] border-[#A3D133]">
+                    <h3 class="text-xl md:text-2xl font-black text-[#1A1A1A] mb-6 flex items-center gap-4 text-[#A3D133] underline decoration-[#F58220] underline-offset-8">
+                        <i data-lucide="user-check" class="w-8 h-8 md:w-10 md:h-10"></i> מכסת ה-30% האנושית
+                    </h3>
+                    <p class="text-base md:text-lg leading-relaxed text-slate-800 italic font-medium m-0">
+                        רק 30% מכלל תלמידי החינוך המיוחד בבית הספר יוכלו להיבחן בע"פ מול גורם אנושי. הבוחן חייב להיות ניטרלי ולא המורה המלמד.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 4: matrix (מטריצת התאמות) -->
+        <section id="content-matrix" class="tab-section hidden space-y-12 animate-slide">
+            <!-- Dynamic Matrix populated by JS -->
+            <div id="matrix-container" class="space-y-12"></div>
+        </section>
+
+    </main>
+
+    <!-- Unified Popup Modal Layer - High compatibility, fixed footer close button -->
+    <div id="modal-layer" class="fixed inset-0 z-[120] hidden flex items-center justify-center p-4 bg-slate-900/70 backdrop-blur-sm transition-all duration-300">
+        <div class="bg-white w-full max-w-2xl max-h-[85vh] rounded-[2.5rem] shadow-2xl overflow-hidden flex flex-col scale-in">
+            <!-- Modal Header - Colors updated dynamically to green/orange only -->
+            <div id="modal-header" class="p-6 text-white flex justify-between items-center shrink-0 shadow-md">
+                <div class="flex items-center gap-4">
+                    <i id="modal-title-icon" data-lucide="info" class="w-8 h-8"></i>
+                    <h3 id="modal-title" class="text-xl md:text-2xl font-black leading-tight m-0">כותרת החלון</h3>
+                </div>
+                <button onclick="closeModal()" class="hover:bg-white/20 p-2 rounded-full transition-colors shrink-0">
+                    <i data-lucide="x" class="w-8 h-8"></i>
+                </button>
+            </div>
+
+            <!-- Modal Content - Scrollable dynamically - Font slightly increased for medium-large readability -->
+            <div id="modal-body" class="p-8 md:p-10 overflow-y-auto grow text-right text-lg md:text-xl leading-relaxed text-slate-800">
+                <!-- Populated by JS -->
+            </div>
+
+            <!-- Modal Footer - Always fixed at bottom, eliminates viewport overflow -->
+            <div class="p-4 md:p-5 bg-slate-50 border-t shrink-0 text-center">
+                <button onclick="closeModal()" class="w-full py-4 bg-[#1A1A1A] hover:bg-[#F58220] text-white text-lg md:text-xl font-bold rounded-xl transition-all shadow-lg active:scale-95 border-b-4 border-slate-800">
+                    סגור פירוט וחזרה
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer - Lime Green #A3D133 with White Card Structure -->
+    <footer class="bg-[#A3D133] py-12 px-4 mt-auto border-t-8 border-white/20 shrink-0">
+        <div class="max-w-4xl mx-auto flex flex-col items-center text-center gap-6">
+            <div class="bg-white px-10 py-6 rounded-3xl shadow-xl border-b-8 border-[#F58220] w-full max-w-2xl border border-slate-100">
+                <h2 class="text-2xl md:text-3xl font-black text-[#F58220] mb-2 underline decoration-[#A3D133] decoration-4 underline-offset-8 italic m-0">אפשרויות - מרכז אבחון וטיפול</h2>
+                <p class="text-base md:text-lg font-bold text-slate-700 m-0 leading-relaxed">מבוסס על עדכוני משרד החינוך 2025-2026 | המינהל הפדגוגי ושפ"י</p>
+            </div>
+            
+            <div class="text-[10px] font-black text-slate-800 uppercase tracking-widest bg-white/40 px-5 py-2 rounded-full shadow-sm">
+                נהלים מעודכנים למאבחנות | הופק לשימוש מקצועי בלבד
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Data and Controller logic -->
+    <script>
+        // Subject accommodations database built directly from the official documents
+        const subjectGroups = [
+            {
+                subject: "התאמות כלליות (באישור ביה\"ס)",
+                items: [
+                    {
+                        id: 'gen-1', level: 1, title: 'הארכת זמן (25%)', authority: 'בית ספר',
+                        necessity: 'על רקע איטיות בביצוע, קשיי קשב או רקע רגשי. לא דורש אבחון דידקטי.',
+                        implementation: 'תוספת של 25% ממשך הבחינה המקורית. מעבר לכך דורש ועדת חריגים. רלוונטי לכל המקצועות.'
+                    },
+                    {
+                        id: 'gen-2', level: 1, title: 'הגדלת שאלון', authority: 'בית ספר',
+                        necessity: 'יעיל עבור ילדים עם קשיי קריאה, עיבוד חזותי או קשב.',
+                        implementation: 'צילום השאלון והנספחים בגודל ברור שאינו פוגע באיכות הכתב. רלוונטי לכל המקצועות.'
+                    },
+                    {
+                        id: 'gen-3', level: 1, title: 'חדר שקט / קבוצה קטנה', authority: 'בית ספר',
+                        necessity: 'לרוב לילדים עם הפרעת קשב או רקע רגשי. מדובר על עד 10 ילדים בחדר.',
+                        implementation: 'הבחירה מבין הילדים היא של ביה"ס. לשים לב שלא תמיד כדאי לרכז הרבה ילדים עם ADHD יחד.'
+                    }
+                ]
+            },
+            {
+                subject: "מקצועות רבי מלל",
+                items: [
+                    {
+                        id: 'rm-1', level: 2, title: 'השמעת שאלון', authority: 'מחוז / מל\"ל',
+                        necessity: 'על רקע קושי בקריאה ויעילות השמעה. ניתן גם באבחון דידקטי.',
+                        implementation: 'שימוש במערכת iTest או MP3. השמעה ב-iTest מאפשרת גם הקלדה אוטומטית.'
+                    },
+                    {
+                        id: 'rm-2', level: 2, title: 'הקלדת תשובות', authority: 'מחוז / מל\"ל',
+                        necessity: 'על רקע קריאות כתב נמוכה מאוד או התעייפות בכתיבה.',
+                        implementation: 'מתבצע במערכת iTest. לא קיים במקצועות דלי מלל.'
+                    },
+                    {
+                        id: 'rm-3', level: 3, title: 'מבחן מותאם', authority: 'מחוז / מל\"ל',
+                        necessity: 'ניתן רק באבחון פסיכו-דידקטי. על רקע קשיי זיכרון וקושי לעבוד לאורך זמן.',
+                        implementation: 'התלמיד מקבל שאלון רגיל אך מבצע בחירה מורחבת בתוכו. הבחירה מעלה את הניקוד לכל שאלה.'
+                    },
+                    {
+                        id: 'rm-4', level: 3, title: 'מבחן בעל פה', authority: 'מחוז / מל\"ל',
+                        necessity: 'ניתן רק באבחון פסיכו-דידקטי. קושי ניכר בהבעה בכתב בגלל קושי שפתי ולא היעדר ידע.',
+                        implementation: 'שלב 1: הכנה עם מחברת (חצי זמן). שלב 2: בחינה מול בוחן ניטרלי שאינו המורה המלמד.'
+                    }
+                ]
+            },
+            {
+                subject: "לשון (עברית/ערבית)",
+                items: [
+                    {
+                        id: 'lang-1', level: 3, title: 'מבחן מותאם', authority: 'מחוז / מל\"ל',
+                        necessity: 'ניתן רק באבחון פסיכו-דידקטי. כאשר יש קושי מהותי בשפה (פונולוגיה, שליפה).',
+                        implementation: 'טופס הבחינה שונה מהרגיל. בחלק הלשוני הדרישה נמוכה יותר. פונט ומרווחים מוגדלים.'
+                    },
+                    {
+                        id: 'lang-2', level: 3, title: 'מותאם + השמעה', authority: 'מחוז / מל\"ל',
+                        necessity: 'הבנת הנקרא היא המהות, לכן השמעה תינתן רק כשהמותאם לבד אינו יעיל.',
+                        implementation: 'השמעה ממוחשבת בתוספת לטופס מותאם.'
+                    },
+                    {
+                        id: 'lang-3', level: 3, title: 'מותאם + שגיאות כתיב', authority: 'מחוז / מל\"ל',
+                        necessity: 'במקרים של ריבוי שגיאות כתיב. אין התעלמות משגיאות ללא מותאם.',
+                        implementation: 'ציון על שגיאות יורד רק בחלק מסוים (עד 2 נקודות מכלל הבחינה).'
+                    }
+                ]
+            },
+            {
+                subject: "אנגלית",
+                items: [
+                    {
+                        id: 'eng-1', level: 2, title: 'השמעת שאלון', authority: 'מחוז / מל\"ל',
+                        necessity: 'ניתן גם באבחון דידקטי. מאפשר מילונית בכל חלקי הבגרות (כולל מודול E).',
+                        implementation: 'באמצעות iTest או MP3.'
+                    },
+                    {
+                        id: 'eng-2', level: 2, title: 'השמעה + שגיאות כתיב', authority: 'מחוז / מל\"ל',
+                        necessity: 'על רקע קושי בקריאה ושגיאות כתיב מרובות. ניתן גם בדידקטי.',
+                        implementation: 'ב-3 יח"ל אין הורדה כלל. ב-4-5 יח"ל הורדה של 4-6 נקודות בלבד.'
+                    },
+                    {
+                        id: 'eng-3', level: 3, title: 'מבחן מתוקשב (בע\"פ)', authority: 'מחוז / מל\"ל',
+                        necessity: 'ניתן רק באבחון פסיכו-דידקטי. פער משמעותי בין כתיבה לביטוי בע\"פ.',
+                        implementation: 'כולל השמעה והקלטה מול מחשב בלבד.'
+                    }
+                ]
+            },
+            {
+                subject: "מתמטיקה",
+                items: [
+                    {
+                        id: 'math-1', level: 3, title: 'מבחן מותאם', authority: 'מחוז / מל\"ל',
+                        necessity: 'ניתן רק באבחון פסיכו-דידקטי + הרחבה במתמטיקה.',
+                        implementation: 'טופס זהה לרגיל עם אפשרויות בחירה רבות יותר. ב-4-5 יח"ל נדרש לענות על כל הנושאים.'
+                    },
+                    {
+                        id: 'math-2', level: 3, title: 'המרת מתמטיקה', authority: 'מחוז / מל\"ל',
+                        necessity: 'רק במקרים של דיסקלקוליה קשה. יש לשקול להימנע ככל האפשר.',
+                        implementation: 'החלפת המקצוע במקצוע מדעי אחר.'
+                    },
+                    {
+                        id: 'math-info', level: 0, title: 'דגשים קריטיים למתמטיקה', authority: 'נהלים',
+                        necessity: 'חשוב לציין: השמעה ברבי מלל כוללת מתמטיקה ב-3 יח"ל בלבד.',
+                        implementation: 'ההשמעה מתבצעת ע"י מערכת ממוחשבת ולא גורם אנושי. אין הקלדה או בע"פ במתמטיקה. שעתוק – בוועדת חריגים בלבד.'
+                    }
+                ]
+            }
+        ];
+
+        const levelsData = {
+            '1-2': {
+                title: 'היתרון האסטרטגי של תלמידי רמות תפקוד 1-2',
+                content: 'תלמיד שעבר ועדת זכאות ואפיון ונקבעה לו רמת תפקוד 1 או 2 אמנם אינו מקבל התאמות בבגרות באופן אוטומטי, אך סיכוייו לקבל סל התאמות נרחב (כולל רמות 2-3) בוועדת ההתאמות המחוזית גבוהים משמעותית. עצם קביעת הזכאות בוועדה מהווה "אישור רשמי" לכך שהתלמיד סובל מלקות משמעותית, ושהמוסד החינוכי כבר ביצע תהליך של מיצוי אפשרויות והתערבויות שכשלו. ועדת ההתאמות נוטה להתייחס להמלצות המאבחן והצוות החינוכי בצורה אחרת כאשר הן מגובות בהחלטת ועדת זכאות ואפיון סטטוטורית.'
+            },
+            '3-4': {
+                title: 'הגדרה ומשמעות פולי-לקות (רמה 3-4)',
+                content: 'תלמיד המוגדר עם פולי-לקות הוא תלמיד שבו מתקיימים בו-זמנית מספר מוקדי קושי, כאשר האינטראקציה ביניהם יוצרת חסם תפקודי שגדול מסך חלקיו. לדוגמה: לקות למידה שפתית חמורה (דיסלקציה/דיסגרפיה קשה) בשילוב עם הפרעת קשב וריכוז (ADHD) היפרקינטית וחריפה; בשילוב עם קשיים בניהול תפקודים ניהוליים (Executive Functions) או קשיים בוויסות רגשי; לעיתים גם לקות בעיבוד חושי או מוטורי. במצב כזה, המאבחנת או הפסיכולוגית קובעות שהילד לא סובל רק מבעיה "נקודתית" בקריאה, אלא מחבילה של לקויות שמשפיעה על כל תחומי החיים (היכולת להתארגן, היכולת לשבת בכיתה, היכולת לתקשר את הידע שלו והחוסן הרגשי שלו).'
+            }
+        };
+
+        // Tab Switching logic
+        function changeTab(tabId) {
+            // Update Active class on button
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('tab-btn-active');
+            });
+            document.getElementById('nav-' + tabId).classList.add('tab-btn-active');
+
+            // Hide/Show contents
+            document.querySelectorAll('.tab-section').forEach(sec => {
+                sec.classList.add('hidden');
+            });
+            document.getElementById('content-' + tabId).classList.remove('hidden');
+        }
+
+        // Populating the Matrix dynamically
+        function generateMatrix() {
+            const container = document.getElementById('matrix-container');
+            container.innerHTML = ''; // Clear prior
+
+            subjectGroups.forEach(group => {
+                const section = document.createElement('div');
+                section.className = "space-y-4";
+                
+                let cardsHtml = '';
+                group.items.forEach(item => {
+                    const levelLabel = item.level > 0 ? `<div class="absolute top-0 left-0 px-4 py-1.5 font-black text-white rounded-br-2xl text-xs ${item.level === 3 ? 'bg-[#F58220]' : (item.level === 2 ? 'bg-[#A3D133]' : 'bg-slate-700')}">רמה ${item.level}</div>` : '';
+                    const orangeCardBg = item.level === 0 ? 'bg-[#FFF8F3]' : '';
+                    
+                    cardsHtml += `
+                        <button onclick="showAccDetails('${group.subject}', '${item.id}')" class="group relative bg-white p-6 md:p-8 rounded-3xl shadow-sm border-2 border-slate-100 hover:border-[#F58220] hover:shadow-md transition-all text-right flex flex-col items-start gap-3 overflow-hidden w-full ${orangeCardBg}">
+                            ${levelLabel}
+                            <h4 class="text-xl md:text-2xl font-black pt-2 group-hover:text-[#F58220] m-0 transition-colors">${item.title}</h4>
+                            <p class="text-sm md:text-base text-slate-600 line-clamp-2 m-0 font-medium">${accShortNecessity(item.necessity)}</p>
+                            <div class="mt-auto w-full pt-4 border-t border-slate-100 flex justify-between items-center text-slate-400">
+                                <span class="text-xs font-black uppercase tracking-widest">${item.authority}</span>
+                                <i data-lucide="settings" class="w-5 h-5 group-hover:text-[#F58220] transition-colors"></i>
+                            </div>
+                        </button>
+                    `;
+                });
+
+                section.innerHTML = `
+                    <div class="flex items-center gap-3">
+                        <div class="w-2.5 h-8 bg-[#A3D133] rounded-full shadow-sm"></div>
+                        <h3 class="text-xl md:text-2xl font-black text-[#1A1A1A] bg-white px-3 py-1 rounded-lg m-0 shadow-sm border border-slate-100">${group.subject}</h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        ${cardsHtml}
+                    </div>
+                `;
+                container.appendChild(section);
+            });
+            lucide.createIcons();
+        }
+
+        function accShortNecessity(txt) {
+            return txt.length > 80 ? txt.substring(0, 80) + '...' : txt;
+        }
+
+        // Modal triggers
+        function openModal(title, headerColorClass, iconName, bodyHtml) {
+            const modal = document.getElementById('modal-layer');
+            const header = document.getElementById('modal-header');
+            const titleEl = document.getElementById('modal-title');
+            const bodyEl = document.getElementById('modal-body');
+            const iconEl = document.getElementById('modal-title-icon');
+
+            titleEl.innerText = title;
+            bodyEl.innerHTML = bodyHtml;
+            header.className = `p-5 text-white flex justify-between items-center shrink-0 shadow-md ${headerColorClass}`;
+            iconEl.setAttribute('data-lucide', iconName);
+            
+            modal.classList.remove('hidden');
+            document.body.classList.add('modal-open');
+            lucide.createIcons();
+        }
+
+        function closeModal() {
+            document.getElementById('modal-layer').classList.add('hidden');
+            document.body.classList.remove('modal-open');
+        }
+
+        function showLevelDetails(lvlKey) {
+            const data = levelsData[lvlKey];
+            const color = lvlKey === '1-2' ? 'bg-[#A3D133]' : 'bg-[#F58220]';
+            const icon = lvlKey === '1-2' ? 'target' : 'brain';
+            
+            const html = `
+                <div class="text-lg md:text-xl leading-relaxed text-slate-800 p-8 bg-slate-50 rounded-3xl border-r-[12px] border-slate-300 shadow-inner font-medium">
+                    ${data.content}
+                </div>
+            `;
+            openModal(data.title, color, icon, html);
+        }
+
+        function showAccDetails(subjectTitle, itemId) {
+            let selectedItem = null;
+            subjectGroups.forEach(g => {
+                if (g.subject === subjectTitle) {
+                    const match = g.items.find(i => i.id === itemId);
+                    if (match) selectedItem = match;
+                }
+            });
+
+            if (!selectedItem) return;
+
+            // Strict use of Green (#A3D133) and Orange (#F58220) only.
+            const headerColor = selectedItem.level === 3 || selectedItem.level === 0 ? 'bg-[#F58220]' : 'bg-[#A3D133]';
+            const html = `
+                <div class="space-y-6">
+                    <section>
+                        <h4 class="text-lg md:text-xl font-black text-[#1A1A1A] mb-3 underline underline-offset-8 decoration-[#F58220] decoration-4">תהליכי בדיקת נחיצות:</h4>
+                        <p class="text-base md:text-lg text-slate-700 bg-blue-50/50 p-5 rounded-2xl border-r-8 border-[#A3D133] m-0 font-medium leading-relaxed">${selectedItem.necessity}</p>
+                    </section>
+                    <section>
+                        <h4 class="text-lg md:text-xl font-black text-[#1A1A1A] mb-3 underline underline-offset-8 decoration-[#A3D133] decoration-4">יישום בבחינה:</h4>
+                        <p class="text-base md:text-lg text-slate-700 bg-green-50/50 p-5 rounded-2xl border-r-8 border-[#F58220] m-0 font-medium leading-relaxed">${selectedItem.implementation}</p>
+                    </section>
+                </div>
+            `;
+            openModal(selectedItem.title, headerColor, 'info', html);
+        }
+
+        // Lifecycle initializers
+        window.onload = function() {
+            lucide.createIcons();
+            generateMatrix();
+            changeTab('principles');
+        };
+    </script>
+</body>
+</html>
